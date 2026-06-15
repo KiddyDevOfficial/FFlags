@@ -1,0 +1,15 @@
+{
+  "name": "FFlags",
+  "tree": {
+    "$className": "DataModel",
+
+    "ReplicatedStorage": {
+      "FFlags": {
+        "$path": "src"
+      },
+      "Shared": {
+        "$path": "example"
+      }
+    }
+  }
+}
